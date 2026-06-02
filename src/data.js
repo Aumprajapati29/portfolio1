@@ -16,7 +16,7 @@ email: 'aumprajapati29@gmail.com',
   resumeHref: '/Aum-Prajapati-Resume.pdf',
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/aumprajapati29/' },
-    { label: 'GitHub', href: 'https://github.com/Aumprajapati29-' },
+    { label: 'GitHub', href: 'https://github.com/Aumprajapati29' },
   ],
 };
 
